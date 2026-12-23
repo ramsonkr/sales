@@ -21,3 +21,7 @@ php artisan optimize
 appolo Lq0DMLcLNLy5G93ZEoqbNg
 api for cms lead
 n8n Ish@27#Kr
+
+Your user ID: 6b2b6f638122400010fbf210
+Your team (workspace) ID: 6b2b6f638122400010fbf0bf
+Account email: rameshcode96@gmail.com
