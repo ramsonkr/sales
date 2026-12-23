@@ -18,6 +18,6 @@ php artisan view:cache
 php artisan optimize
 
 
-appolo 9DxgKz_AB0oQVLwrS1dAsQ for users mC9oxdbalisHJeJEbzuFRA
+appolo Lq0DMLcLNLy5G93ZEoqbNg
 api for cms lead
 n8n Ish@27#Kr
