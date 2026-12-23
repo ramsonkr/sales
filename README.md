@@ -7,3 +7,12 @@ php artisan key:generate
 php artisan migrate --force
 
 php artisan optimize:clear
+
+chmod -R 775 storage
+chmod -R 775 bootstrap/cache
+
+php artisan optimize:clear
+php artisan config:cache
+php artisan route:cache
+php artisan view:cache
+php artisan optimize
